@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Data (download separately, see README)
+data/
+src/data/*.csv
+src/data/*.parquet
+*.csv.gz
+
+# Training outputs
+checkpoints/
+lightning_logs/
+reports/
+*.ckpt
+*.pth
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
